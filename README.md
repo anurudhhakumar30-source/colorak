@@ -30,7 +30,7 @@
 Clone the repository:
 
 ```bash
-git clone https://github.com/anuruddhakumar30-source/colorak.git
+git clone https://github.com/anurudhhakumar30-source/colorak.git
 cd colorak
 ```
 
@@ -220,7 +220,7 @@ See the `LICENSE` file for details.
 
 **Anuruddha Kumar**
 
-GitHub: https://github.com/anuruddhakumar30-source
+GitHub: https://github.com/anurudhhakumar30-source
 
 ---
 

@@ -7,19 +7,20 @@ Command-line interface for the colorak package.
 
 import argparse
 
-from colorak.utils import (
-    print_all_presets,
-    print_color_preview,
-)
-
-from colorak.version import __version__
 from colorak.colors import RESET
+from colorak.utils import print_all_presets, print_color_preview
+from colorak.version import __version__
 
 
-def main():
+def main() -> None:
+    """Run the colorak command-line interface."""
+
     parser = argparse.ArgumentParser(
         prog="colorak",
-        description="A cross-platform terminal color utility inspired by the Windows CMD color command."
+        description=(
+            "A cross-platform terminal color utility "
+            "inspired by the Windows CMD color command."
+        ),
     )
 
     parser.add_argument(
@@ -27,17 +28,16 @@ def main():
         nargs="?",
         default="help",
         metavar="COMMAND",
-        help="Preset (a-z) or command (list, version, help, reset)"
+        help="Preset (a-z) or command (list, version, help, reset)",
     )
 
     parser.add_argument(
         "--version",
         action="version",
-        version=f"colorak {__version__}"
+        version=f"colorak {__version__}",
     )
 
     args = parser.parse_args()
-
     command = args.command.lower().strip()
 
     # ---------------------------
@@ -76,10 +76,7 @@ def main():
     # Invalid Command
     # ---------------------------
 
-    print(
-        f"Unknown command '{command}'.\n"
-        "Run 'colorak help' for usage."
-    )
+    print(f"Unknown command '{command}'.\n" "Run 'colorak help' for usage.")
 
 
 if __name__ == "__main__":
