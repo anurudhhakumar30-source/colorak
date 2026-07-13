@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colorak"
+version = "0.1.0"
+description = "A cross-platform terminal color utility inspired by the Windows CMD color command."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+
+authors = [
+    { name = "Anuruddha Kumar" }
+]
+
+keywords = [
+    "terminal",
+    "color",
+    "console",
+    "cli",
+    "ansi",
+    "windows",
+    "cmd",
+    "git-bash",
+    "powershell"
+]
+
+
+
+[project.urls]
+Homepage = "https://github.com/anuruddhakumar30-source/colorak"
+Repository = "https://github.com/anuruddhakumar30-source/colorak"
+Issues = "https://github.com/anuruddhakumar30-source/colorak/issues"
+
+[project.scripts]
+colorak = "colorak.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["colorak*"]
